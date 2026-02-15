@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Resumes</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        nav {
+            background-color: #007bff;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 2rem;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 2rem;
+            color: #4a148c;
+        }
+
+        .resume-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .resume-grid img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .resume-grid img:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>Resume Builder</h1>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="resume-builder.html">Build Resume</a>
+            <a href="login.html">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="heading">My Resumes</div>
+        <div class="resume-grid">
+            <img src="template1.png" alt="Resume 1">
+            <img src="template2.png" alt="Resume 2">
+            <img src="template3.png" alt="Resume 3">
+            <img src="template4.png" alt="Resume 4">
+            <img src="template5.png" alt="Resume 5">
+        </div>
+    </div>
+
+</body>
+</html>

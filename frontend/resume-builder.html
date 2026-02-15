@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="styles2.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background"></div>
+    <div class="container">
+        <h2 class="title">Resume Builder</h2>
+
+        <form id="resume-form" class="form">
+            <div class="input-group">
+                <input type="text" id="name" placeholder="Full Name" required>
+            </div>
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="phone" placeholder="Phone Number" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="address" placeholder="Address" required>
+            </div>
+            <div class="input-group">
+                <textarea id="objective" placeholder="Career Objective"></textarea>
+            </div>
+
+            <h3>Education</h3>
+            <div class="input-group">
+                <input type="text" id="ssc" placeholder="SSC Marks" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="hsc" placeholder="HSC Marks" required>
+            </div>
+
+            <h3>Skills</h3>
+            <div class="input-group">
+                <input type="text" id="skills" placeholder="E.g. Java, Python, Web Development" required>
+            </div>
+
+            <h3>Work Experience</h3>
+            <div class="input-group">
+                <input type="text" id="experience" placeholder="Previous Job / Internship">
+            </div>
+
+            <h3>Hobbies</h3>
+            <div class="input-group">
+                <input type="text" id="hobbies" placeholder="E.g. Reading, Music, Sports">
+            </div>
+
+            <button type="button" id="generate-btn" class="btn">Generate Resume</button>
+        </form>
+
+        <h3>Choose a Template:</h3>
+        <div class="templates">
+            <img src="template1.png" alt="Template 1" class="template" data-template="template1">
+            <img src="template2.png" alt="Template 2" class="template" data-template="template2">
+            <img src="template3.png" alt="Template 3" class="template" data-template="template3">
+            <img src="template4.png" alt="Template 4" class="template" data-template="template4">
+            <img src="template5.png" alt="Template 5" class="template" data-template="template5">
+            <img src="template6.png" alt="Template 6" class="template" data-template="template6">
+            <img src="template7.png" alt="Template 7" class="template" data-template="template7">
+            <img src="template8.png" alt="Template 8" class="template" data-template="template8">
+            <img src="template9.png" alt="Template 9" class="template" data-template="template9">
+            <img src="template10.png" alt="Template 10" class="template" data-template="template10">
+        </div>
+
+        <div id="resume-preview" class="preview">
+            <h2 id="preview-name"></h2>
+            <p><strong>Email:</strong> <span id="preview-email"></span></p>
+            <p><strong>Phone:</strong> <span id="preview-phone"></span></p>
+            <p><strong>Address:</strong> <span id="preview-address"></span></p>
+            <p><strong>Objective:</strong> <span id="preview-objective"></span></p>
+
+            <h3>Education</h3>
+            <p><strong>SSC Marks:</strong> <span id="preview-ssc"></span></p>
+            <p><strong>HSC Marks:</strong> <span id="preview-hsc"></span></p>
+
+            <h3>Skills</h3>
+            <p id="preview-skills"></p>
+
+            <h3>Work Experience</h3>
+            <p id="preview-experience"></p>
+
+            <h3>Hobbies</h3>
+            <p id="preview-hobbies"></p>
+        </div>
+
+        <div class="download-buttons">
+            <button id="download-btn" class="btn">Download PDF</button>
+            <button id="download-img-btn" class="btn">Download as Image</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
